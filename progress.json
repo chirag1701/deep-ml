@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:11:22.662Z",
+  "generated_at": "2026-12-02T06:52:39.554Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -87,6 +87,19 @@
       "path": "problems/0023-softmax-activation-function-implementation",
       "first_solved_at": "2026-12-01T06:11:23.514Z",
       "last_pushed_at": "2026-12-01T06:11:23.514Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:134": {
+      "kind": "problem",
+      "id": "134",
+      "title": "Compute Multi-class Cross-Entropy Loss",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/134",
+      "path": "problems/0134-compute-multi-class-cross-entropy-loss",
+      "first_solved_at": "2026-12-02T06:52:38.117Z",
+      "last_pushed_at": "2026-12-02T06:52:38.117Z",
       "language": "python",
       "lines": 7
     }
